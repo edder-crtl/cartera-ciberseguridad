@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wallet de Ciberseguridad — Edder Alexander Robayo Castillo</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1a2438;
+      --border: #24324d;
+      --text: #e5ecf6;
+      --muted: #93a4c3;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #13203d 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 48px 20px 72px; }
+    header {
+      border: 1px solid var(--border);
+      background: linear-gradient(135deg, rgba(26,36,56,0.92), rgba(17,24,39,0.96));
+      border-radius: 18px;
+      padding: 36px;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56,189,248,0.12);
+      border: 1px solid rgba(56,189,248,0.3);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.2; margin-bottom: 10px; }
+    header p { color: var(--muted); max-width: 720px; font-size: 16px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .stat {
+      background: rgba(11,17,32,0.65);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .stat strong { display: block; font-size: 20px; color: #fff; }
+    .stat span { font-size: 13px; color: var(--muted); }
+    h2 {
+      font-size: 22px;
+      margin: 40px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .cert-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .meta { font-size: 12px; color: var(--accent-2); font-weight: 600; margin-bottom: 6px; }
+    .card h3 { font-size: 17px; line-height: 1.35; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); margin-bottom: 16px; flex: 1; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+    .btn {
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface-2);
+    }
+    .btn-primary {
+      background: rgba(56,189,248,0.16);
+      border-color: rgba(56,189,248,0.45);
+      color: #e0f2fe;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .chip {
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Wallet de Ciberseguridad</div>
+      <h1>Edder Alexander Robayo Castillo</h1>
+      <p>Credenciales verificables y proyectos prácticos completados en el programa <strong>Google Cybersecurity (Coursera)</strong>: control de acceso, respuesta a incidentes con NIST CSF, investigación de logs con SQL y endurecimiento de permisos en Linux.</p>
+      <div class="stats">
+        <div class="stat"><strong>4</strong><span>Certificados Google / Coursera</span></div>
+        <div class="stat"><strong>4</strong><span>Proyectos documentados</span></div>
+        <div class="stat"><strong>NIST CSF</strong><span>Marco de respuesta aplicado</span></div>
+        <div class="stat"><strong>Linux &amp; SQL</strong><span>Herramientas prácticas</span></div>
+      </div>
+    </header>
+
+    <h2>Certificados verificables</h2>
+    <section class="grid">
+      <article class="card">
+        <img class="cert-img" src="certificados/01-fundamentos-ciberseguridad.jpg" alt="Certificado Fundamentos de la ciberseguridad">
+        <div class="card-body">
+          <div class="meta">11 nov 2026 · ID: 25QIS1SQTKJJ</div>
+          <h3>Fundamentos de la ciberseguridad</h3>
+          <p>Google Career Certificates vía Coursera.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="https://coursera.org/verify/25QIS1SQTKJJ" target="_blank" rel="noopener">Verificar en Coursera</a>
+            <a class="btn" href="certificados/01-fundamentos-ciberseguridad.pdf" target="_blank">PDF oficial</a>
+            <a class="btn" href="certificados/01-fundamentos-ciberseguridad.jpg" target="_blank">Imagen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="cert-img" src="certificados/02-gestion-riesgos-seguridad.jpg" alt="Certificado Gestiona los riesgos de seguridad">
+        <div class="card-body">
+          <div class="meta">06 dic 2026 · ID: 4MJVQLRQ0QX0</div>
+          <h3>Ve a lo seguro: Gestiona los riesgos de seguridad</h3>
+          <p>Google Career Certificates vía Coursera.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="https://coursera.org/verify/4MJVQLRQ0QX0" target="_blank" rel="noopener">Verificar en Coursera</a>
+            <a class="btn" href="certificados/02-gestion-riesgos-seguridad.pdf" target="_blank">PDF oficial</a>
+            <a class="btn" href="certificados/02-gestion-riesgos-seguridad.jpg" target="_blank">Imagen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="cert-img" src="certificados/03-redes-y-seguridad-de-redes.jpg" alt="Certificado Redes y seguridad de redes">
+        <div class="card-body">
+          <div class="meta">15 dic 2026 · ID: F0WOE03BI6XW</div>
+          <h3>Conexión y protección: Redes y seguridad de redes</h3>
+          <p>Google Career Certificates vía Coursera.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="https://coursera.org/verify/F0WOE03BI6XW" target="_blank" rel="noopener">Verificar en Coursera</a>
+            <a class="btn" href="certificados/03-redes-y-seguridad-de-redes.pdf" target="_blank">PDF oficial</a>
+            <a class="btn" href="certificados/03-redes-y-seguridad-de-redes.jpg" target="_blank">Imagen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="cert-img" src="certificados/04-herramientas-linux-y-sql.jpg" alt="Certificado Herramientas del oficio: Linux y SQL">
+        <div class="card-body">
+          <div class="meta">29 dic 2026 · ID: MVIAYDJBI0PF</div>
+          <h3>Herramientas del oficio: Linux y SQL</h3>
+          <p>Google Career Certificates vía Coursera.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="https://coursera.org/verify/MVIAYDJBI0PF" target="_blank" rel="noopener">Verificar en Coursera</a>
+            <a class="btn" href="certificados/04-herramientas-linux-y-sql.pdf" target="_blank">PDF oficial</a>
+            <a class="btn" href="certificados/04-herramientas-linux-y-sql.jpg" target="_blank">Imagen</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <h2>Proyectos y laboratorios</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="card-body">
+          <div class="meta">IAM · Auditoría de accesos</div>
+          <h3>01. Análisis de control de acceso</h3>
+          <p>Revisión del evento 1227 (<code>FAUX_BANK</code>) ejecutado con la cuenta compartida <code>legaldministrador</code>, hallazgos sobre ciclo de vida de cuentas y plan de mitigación con MFA y mínimo privilegio.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="proyectos/01-analisis-control-de-acceso/Informe_profesional_analisis_control_de_acceso.docx">Informe (.docx)</a>
+            <a class="btn" href="proyectos/01-analisis-control-de-acceso/README.md">Resumen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="meta">Respuesta a incidentes · NIST CSF</div>
+          <h3>02. Plan ante ataque DDoS (ICMP)</h3>
+          <p>Análisis de un ataque DDoS por inundación ICMP de 2 horas y plan de acción completo bajo las cinco funciones del marco NIST CSF: Identificar, Proteger, Detectar, Responder y Recuperar.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="proyectos/02-respuesta-incidente-ddos-nist/plan_respuesta_incidente_ddos_nist.pdf" target="_blank">Plan (.pdf)</a>
+            <a class="btn" href="proyectos/02-respuesta-incidente-ddos-nist/README.md">Resumen</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="meta">SQL · Análisis de registros</div>
+          <h3>03. Consultas SQL de seguridad</h3>
+          <p>Seis consultas para aislar intentos fallidos fuera de horario, revisar fechas críticas, filtrar orígenes por país y segmentar departamentos usando <code>AND</code>, <code>OR</code>, <code>NOT LIKE</code> y <code>BETWEEN</code>.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="proyectos/03-consultas-sql-investigacion/consultas_seguridad.sql">Script (.sql)</a>
+            <a class="btn" href="proyectos/03-consultas-sql-investigacion/Aplicacion_de_filtros_SQL_informe_profesional.docx">Informe (.docx)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="meta">Linux · Mínimo privilegio</div>
+          <h3>04. Permisos en Linux</h3>
+          <p>Auditoría con <code>ls -la</code> y endurecimiento con <code>chmod</code> (<code>644</code>, <code>440</code>, <code>700</code>) sobre archivos regulares, ocultos y directorios críticos en <code>/home/researcher2/projects</code>.</p>
+          <div class="links">
+            <a class="btn btn-primary" href="proyectos/04-permisos-archivos-linux/aplicar_permisos.sh">Script (.sh)</a>
+            <a class="btn" href="proyectos/04-permisos-archivos-linux/Informe_profesional_permisos_Linux.docx">Informe (.docx)</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <h2>Competencias técnicas</h2>
+    <div class="chips">
+      <span class="chip">NIST Cybersecurity Framework</span>
+      <span class="chip">Gestión de riesgos</span>
+      <span class="chip">Control de acceso (IAM)</span>
+      <span class="chip">Mínimo privilegio</span>
+      <span class="chip">Firewall y antispoofing</span>
+      <span class="chip">Mitigación DDoS / ICMP</span>
+      <span class="chip">IDS/IPS y SIEM</span>
+      <span class="chip">Linux (ls, chmod)</span>
+      <span class="chip">SQL (filtrado de logs)</span>
+    </div>
+
+    <footer>
+      Edder Alexander Robayo Castillo · Wallet de Ciberseguridad · Publicado en GitHub Pages
+    </footer>
+  </div>
+</body>
+</html>
